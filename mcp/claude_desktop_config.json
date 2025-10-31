@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "matlab-server": {
+      "command": "node",
+      "args": ["C:\\Users\\MIDASIT\\matlab-mcp-server\\build\\index.js"],
+      "env": {
+        "MATLAB_PATH": "C:\\Program Files\\MATLAB\\R2025a\\bin\\matlab.exe"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
